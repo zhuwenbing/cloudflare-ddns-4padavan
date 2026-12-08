@@ -1,0 +1,19 @@
+# Cloudflare API Token with Zone.DNS:Edit permission.
+api_token=YOUR_API_TOKEN
+
+# Cloudflare Zone ID.
+zone_id=YOUR_ZONE_ID
+
+# Root domain. Required for @ and short host names.
+domain=example.com
+
+# host:type:proxied:ttl
+# Use @ for the root domain.
+records=home:A:false:1,@:AAAA:false:1
+
+# Optional state file.
+# state_file=/etc/storage/cloudflare-ddns/lastIPs
+
+# Legacy Global API Key authentication (not recommended).
+# auth_email=you@example.com
+# auth_key=YOUR_GLOBAL_API_KEY
